@@ -4,6 +4,8 @@ Paper Plugin Manager (A.K.A. PCB Plugin Manager).
 
 A lightweight package manager for Paper and Spigot plugins. Installs from Modrinth, Hangar, SpigotMC and GitHub Releases.
 
+![Terminal showing the ppm logo and its list of commands](ppm.png)
+
 ## Build
 
 ```sh
